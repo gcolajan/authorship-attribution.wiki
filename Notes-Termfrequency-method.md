@@ -6,4 +6,4 @@
 ## Classifier un nouveau texte
 * Depuis une extraction des termes pertinents, comparer le vecteur colonne du texte avec la matrice de connaissance --> classification bayésienne naïf.
 
-[x] :+1: 
+- [x] :+1: 

@@ -1,0 +1,9 @@
+## Création du classifieur
+* Calcul de tfi et idf pour chaque terme
+* Régler le seuil de tf*idf pour obtenir les termes les plus significatifs
+* (Tuner avec validation set pour affiner le réglage du seuil)
+
+## Classifier un nouveau texte
+* Depuis une extraction des termes pertinents, comparer le vecteur colonne du texte avec la matrice de connaissance --> classification bayésienne naïf.
+
+[ ] :+1: 

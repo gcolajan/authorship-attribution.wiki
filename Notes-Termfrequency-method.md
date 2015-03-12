@@ -8,3 +8,6 @@
 * Depuis une extraction des termes pertinents, comparer le vecteur colonne du texte avec la matrice de connaissance --> classification bayésienne naïf.
 
 - [x] :+1: 
+
+## Historique du développement
+* Utilisation du term-frequency criterion avec inverse document frequency

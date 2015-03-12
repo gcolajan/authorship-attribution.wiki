@@ -1,5 +1,6 @@
 ## Création du classifieur
 * Calcul de tfi et idf pour chaque terme
+*      Calcul de idf : omega est calculé sur le set de tous les articles de tous les auteurs.
 * Régler le seuil de tf*idf pour obtenir les termes les plus significatifs
 * (Tuner avec validation set pour affiner le réglage du seuil)
 
